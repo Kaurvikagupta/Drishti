@@ -1,4 +1,4 @@
-# DRISHTI v5.3 SARVATRA 🇮🇳
+# DRISHTI
 ## Global Geopolitical Intelligence Platform
 **Jai Shree Mahakal! | Zero Cost | 17 Layers | 70+ Sources**
 
