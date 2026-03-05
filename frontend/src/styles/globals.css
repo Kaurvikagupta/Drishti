@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #050c1a;
+  color: #e2e8f0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a1628; }
+::-webkit-scrollbar-thumb { background: #1e4080; border-radius: 2px; }
+
+.glow-orange { text-shadow: 0 0 20px rgba(255,102,0,0.8); }
+.glow-green { text-shadow: 0 0 15px rgba(0,255,136,0.6); }
+.panel { background: rgba(10,22,40,0.85); border: 1px solid rgba(0,255,136,0.15); border-radius: 8px; backdrop-filter: blur(8px); }
+.alert-CRITICAL { border-left: 3px solid #ff2222; background: rgba(255,34,34,0.08); }
+.alert-HIGH { border-left: 3px solid #ff8800; background: rgba(255,136,0,0.08); }
+.alert-MEDIUM { border-left: 3px solid #ffcc00; background: rgba(255,204,0,0.06); }
+.alert-LOW { border-left: 3px solid #00aaff; background: rgba(0,170,255,0.06); }
+@keyframes pulse-ring { 0%{transform:scale(1);opacity:0.8} 100%{transform:scale(1.5);opacity:0} }
+.pulse { animation: pulse-ring 2s infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+.blink { animation: blink 1.5s infinite; }

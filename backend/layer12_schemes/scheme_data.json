@@ -1,0 +1,151 @@
+{
+  "schemes": [
+    {
+      "id": "PLI_ELECTRONICS",
+      "name": "PLI Electronics & Semiconductors",
+      "ministry": "MeitY",
+      "outlay_crore": 76000,
+      "sector": "technology",
+      "trigger_events": [
+        "semiconductor_price_surge",
+        "china_export_restriction",
+        "taiwan_crisis"
+      ],
+      "trigger_countries": [
+        "CHN",
+        "TWN",
+        "USA",
+        "KOR"
+      ],
+      "trigger_commodities": [
+        "semiconductors",
+        "chips"
+      ]
+    },
+    {
+      "id": "PM_GATISHAKTI",
+      "name": "PM GatiShakti National Master Plan",
+      "ministry": "Commerce",
+      "outlay_crore": 100000,
+      "sector": "infrastructure",
+      "trigger_events": [
+        "port_disruption",
+        "shipping_route_blockage"
+      ],
+      "trigger_countries": [
+        "ARE",
+        "SAU",
+        "CHN"
+      ],
+      "trigger_commodities": [
+        "shipping",
+        "logistics"
+      ]
+    },
+    {
+      "id": "PM_KISAN",
+      "name": "PM-KISAN Samman Nidhi",
+      "ministry": "Agriculture",
+      "outlay_crore": 60000,
+      "sector": "agriculture",
+      "trigger_events": [
+        "fertilizer_shortage",
+        "food_crisis",
+        "drought"
+      ],
+      "trigger_countries": [
+        "RUS",
+        "UKR",
+        "CAN"
+      ],
+      "trigger_commodities": [
+        "fertilizers",
+        "wheat",
+        "urea"
+      ]
+    },
+    {
+      "id": "UJJWALA",
+      "name": "PM Ujjwala Yojana",
+      "ministry": "Petroleum",
+      "outlay_crore": 16000,
+      "sector": "energy",
+      "trigger_events": [
+        "oil_price_spike",
+        "hormuz_closure"
+      ],
+      "trigger_countries": [
+        "SAU",
+        "IRQ",
+        "IRN",
+        "ARE"
+      ],
+      "trigger_commodities": [
+        "LPG",
+        "crude_oil"
+      ]
+    },
+    {
+      "id": "DEFENCE_INDIGENISATION",
+      "name": "Defence Indigenisation",
+      "ministry": "Defence",
+      "outlay_crore": 150000,
+      "sector": "defence",
+      "trigger_events": [
+        "russia_ukraine_war",
+        "arms_embargo",
+        "china_military_threat"
+      ],
+      "trigger_countries": [
+        "RUS",
+        "USA",
+        "ISR",
+        "PAK",
+        "CHN"
+      ],
+      "trigger_commodities": [
+        "weapons",
+        "aircraft"
+      ]
+    },
+    {
+      "id": "IMEC_CORRIDOR",
+      "name": "India-Middle East-Europe Corridor",
+      "ministry": "MEA",
+      "outlay_crore": 40000,
+      "sector": "trade",
+      "trigger_events": [
+        "red_sea_crisis",
+        "suez_blockage",
+        "houthi_attacks"
+      ],
+      "trigger_countries": [
+        "ARE",
+        "SAU",
+        "ISR"
+      ],
+      "trigger_commodities": [
+        "shipping"
+      ]
+    },
+    {
+      "id": "DIGITAL_INDIA",
+      "name": "Digital India Programme",
+      "ministry": "MeitY",
+      "outlay_crore": 14000,
+      "sector": "technology",
+      "trigger_events": [
+        "cyber_attack",
+        "undersea_cable_cut"
+      ],
+      "trigger_countries": [
+        "CHN",
+        "USA"
+      ],
+      "trigger_commodities": [
+        "semiconductors",
+        "telecom"
+      ]
+    }
+  ]
+}
